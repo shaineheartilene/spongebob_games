@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard</title>
+  <link rel="stylesheet" href="leaderboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+  <audio id="bgMusic" autoplay loop>
+    <source src="sounds/rakehorpipe.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- bubbles -->
+  <div class="bubble-layer">
+    <div class="bubble b1"></div>
+    <div class="bubble b2"></div>
+    <div class="bubble b3"></div>
+    <div class="bubble b4"></div>
+    <div class="bubble b5"></div>
+    <div class="bubble b6"></div>
+    <div class="bubble b7"></div>
+    <div class="bubble b8"></div>
+  </div>
+
+  <div class="leaderboard-container">
+    <h1>Bikini Bottom Match Leaderboard</h1>
+
+    <div class="table-wrapper">
+      <table id="leaderboardTable">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Player Name</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div id="playerRankMessage" class="rank-alert" style="display: none;"></div>
+
+    <button onclick="window.location.href='match_game.html'">Back to the Game</button>
+  </div>
+
+  <script src="leaderboard.js"></script>
+  
+</body>
+</html>

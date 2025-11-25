@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: url('images/jellyfish_fields.jpg') center/cover no-repeat fixed;
+  color: #fff;
+  text-align: center;
+}
+
+.leaderboard-container {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #ffeb3b;
+  text-shadow: 2px 2px #000;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #8b0000;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 10px #f0e6d2;
+  margin: 20px 0;
+}
+
+button:hover { background-color: #a52a2a; }
+
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+th, td {
+  padding: 12px;
+  font-size: 1.2em;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+}
+
+th {
+  background-color: #ffeb3b;
+  color: #000;
+}
+
+
+.rank-alert {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #ffeb3b;
+  color: #000;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #000;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  font-size: 1.2em;
+}
+
+@media (max-width: 600px) {
+
+  h1 {
+      font-size: 1.8em;
+  }
+
+  table {
+      width: 95%;
+  }
+
+  th, td {
+      padding: 8px;
+      font-size: 1em;
+  }
+
+  button {
+      width: 90%;
+      font-size: 1.1em;
+  }
+
+  .leaderboard-container {
+      padding: 20px 10px;
+  }
+}

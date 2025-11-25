@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: url('images/jellyfish_fields.jpg') center/cover no-repeat fixed;
+  color: #fff;
+  text-align: center;
+}
+
+.landing-container {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  padding: 40px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.game-logo {
+  width: 150px;
+  max-width: 55%;
+  height: auto;
+  margin-bottom: 20px;
+  filter: drop-shadow(2px 2px 4px #000);
+  animation: popIn 0.8s ease-out;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+h1 {
+  font-family: 'Slackey', cursive;
+  font-size: clamp(2.3rem, 6vw, 3.4rem);
+  color: #ffeb3b;
+  text-shadow: 2px 2px #000;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  color: #fff1d5;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px #000;
+  max-width: 520px;
+}
+
+button,
+.link-btn {
+  padding: 14px 30px;
+  font-size: 1.1em;
+  background-color: #fcff53;
+  border: none;
+  border-radius: 12px;
+  color: #050505;
+  cursor: pointer;
+  box-shadow: 0 0 10px #fff;
+  transition: 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover,
+.link-btn:hover {
+  background-color: #ffc13b;
+  transform: scale(1.05);
+}
+
+.button-group {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  animation: slideUp 1s ease-out;
+}
+
+.button-group button,
+.button-group .link-btn {
+  box-shadow: 0 0 15px #ffeb3b;
+}
+
+.button-group button:hover,
+.button-group .link-btn:hover {
+  box-shadow: 0 0 25px #ffc13b;
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(30px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.link-btn {
+  text-decoration: none;
+}
+
+.back-btn {
+  margin-top: 14px;
+  background-color: #ffd369;
+  font-size: 1rem;
+  padding: 12px 24px;
+}
+
+@media (max-width: 480px) {
+  .landing-container {
+    padding: 30px 16px;
+  }
+
+  .button-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .button-group button,
+  .button-group .link-btn,
+  .back-btn {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
